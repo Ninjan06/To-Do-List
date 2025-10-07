@@ -1,0 +1,49 @@
+.todo {
+    width: 600px;
+    min-height: 732px;
+    background-color: #f0f0f0;
+    border-radius: 20px;
+    padding: 0px 44px;
+    padding-bottom: 30px; 
+    margin: auto;
+    margin-top: 174px;
+    margin-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+}
+.todo-header {
+    font-size: 36px;
+    font-weight: 600;
+    color: #000;
+    margin-top: 84px;
+    line-height: 34px;
+}
+.todo-add {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    margin-top: 45px;
+    align-items: center;
+}
+.todo-input {
+    border-radius: 50px;
+    background-color: #cbd0d9;
+    border: none;
+    width: 576px;
+    height: 80px;
+    padding-left: 35px;
+    font-size: 20px;
+}
+.todo-add-btn {
+    border-radius: 50px;
+    background: #ff6739;
+    width: 187px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: -100px;
+    color: #fff;
+    font-size: 26px;
+    font-weight: 600;
+}
